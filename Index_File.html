@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UH Campus Network Status</title>
+  <style>
+    body  { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; color: #222; }
+    header { background: #1f3b57; color: #fff; padding: 20px; }
+    main  { max-width: 800px; margin: 20px auto; padding: 0 16px; }
+    table { width: 100%; border-collapse: collapse; background: #fff; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    th    { background: #e3e8ee; }
+    .up   { color: #1a7f37; font-weight: bold; }
+    footer { text-align: center; font-size: 0.9em; color: #555; padding: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>UH Campus Network Status</h1>
+    <p>Static site hosted on Render for 7COM2008 Task 3 (student 25113570)</p>
+  </header>
+  <main>
+    <h2>Service overview</h2>
+    <table>
+      <tr><th>Service</th><th>Location</th><th>Status</th></tr>
+      <tr><td>Campus Wi-Fi (AP1 and AP2)</td><td>Old building</td><td class="up">Online</td></tr>
+      <tr><td>SDN core ring (ONOS)</td><td>Server room</td><td class="up">Online</td></tr>
+      <tr><td>Lecture room PCs (H1 to H6)</td><td>Rooms A to F</td><td class="up">Online</td></tr>
+      <tr><td>Internet gateway (NAT)</td><td>Cloud edge</td><td class="up">Online</td></tr>
+    </table>
+    <h2>About this page</h2>
+    <p>This page is served from a GitHub repository through a Render static site.
+       It was fetched from host H1 inside a Mininet emulation using curl and lynx,
+       through three switches and a NAT gateway.</p>
+  </main>
+  <footer>University of Hertfordshire - Wireless Mobile and Cloud Networking</footer>
+</body>
+</html>
